@@ -1,0 +1,28 @@
+# LeetCode Solutions
+
+Python solutions to selected LeetCode problems. Each solution is organized by problem number and kept in its own folder. Original challenge statements remain on LeetCode rather than being copied into this repository.
+
+## Problems
+
+- [0001 — Two Sum](./0001-two-sum/0001-two-sum.py) · [Challenge](https://leetcode.com/problems/two-sum/)
+- [0002 — Add Two Numbers](./0002-add-two-numbers/0002-add-two-numbers.py) · [Challenge](https://leetcode.com/problems/add-two-numbers/)
+- [0003 — Longest Substring Without Repeating Characters](./0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py) · [Challenge](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
+- [0009 — Palindrome Number](./0009-palindrome-number/0009-palindrome-number.py) · [Challenge](https://leetcode.com/problems/palindrome-number/)
+- [0013 — Roman to Integer](./0013-roman-to-integer/0013-roman-to-integer.py) · [Challenge](https://leetcode.com/problems/roman-to-integer/)
+- [0014 — Longest Common Prefix](./0014-longest-common-prefix/0014-longest-common-prefix.py) · [Challenge](https://leetcode.com/problems/longest-common-prefix/)
+- [0020 — Valid Parentheses](./0020-valid-parentheses/0020-valid-parentheses.py) · [Challenge](https://leetcode.com/problems/valid-parentheses/)
+- [0022 — Generate Parentheses](./0022-generate-parentheses/0022-generate-parentheses.py) · [Challenge](https://leetcode.com/problems/generate-parentheses/)
+- [0026 — Remove Duplicates from Sorted Array](./0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.py) · [Challenge](https://leetcode.com/problems/remove-duplicates-from-sorted-array/)
+- [0125 — Valid Palindrome](./0125-valid-palindrome/0125-valid-palindrome.py) · [Challenge](https://leetcode.com/problems/valid-palindrome/)
+- [0136 — Single Number](./0136-single-number/0136-single-number.py) · [Challenge](https://leetcode.com/problems/single-number/)
+- [0217 — Contains Duplicate](./0217-contains-duplicate/0217-contains-duplicate.py) · [Challenge](https://leetcode.com/problems/contains-duplicate/)
+- [0242 — Valid Anagram](./0242-valid-anagram/0242-valid-anagram.py) · [Challenge](https://leetcode.com/problems/valid-anagram/)
+- [1929 — Concatenation of Array](./1929-concatenation-of-array/1929-concatenation-of-array.py) · [Challenge](https://leetcode.com/problems/concatenation-of-array/)
+- [2011 — Final Value of Variable After Performing Operations](./2011-final-value-of-variable-after-performing-operations/2011-final-value-of-variable-after-performing-operations.py) · [Challenge](https://leetcode.com/problems/final-value-of-variable-after-performing-operations/)
+- [2114 — Maximum Number of Words Found in Sentences](./2114-maximum-number-of-words-found-in-sentences/2114-maximum-number-of-words-found-in-sentences.py) · [Challenge](https://leetcode.com/problems/maximum-number-of-words-found-in-sentences/)
+- [2235 — Add Two Integers](./2235-add-two-integers/2235-add-two-integers.py) · [Challenge](https://leetcode.com/problems/add-two-integers/)
+- [2469 — Convert the Temperature](./2469-convert-the-temperature/2469-convert-the-temperature.py) · [Challenge](https://leetcode.com/problems/convert-the-temperature/)
+
+## Run a solution
+
+Solutions use the LeetCode-provided method signatures. Run or submit an individual file with a small local harness, or paste the class/method into the corresponding LeetCode editor.
