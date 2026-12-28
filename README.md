@@ -35,6 +35,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | [0027-remove-element](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1480-running-sum-of-1d-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
@@ -55,6 +56,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 ## Math
@@ -65,11 +67,13 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 ## Sorting
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
@@ -80,4 +84,12 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | ------- |
 | [0027-remove-element](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
