@@ -26,3 +26,15 @@ Python solutions to selected LeetCode problems. Each solution is organized by pr
 ## Run a solution
 
 Solutions use the LeetCode-provided method signatures. Run or submit an individual file with a small local harness, or paste the class/method into the corresponding LeetCode editor.
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
+<!---LeetCode Topics End-->
