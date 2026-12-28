@@ -34,6 +34,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | ------- |
 | [0027-remove-element](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0066-plus-one) |
+| [0088-merge-sorted-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1480-running-sum-of-1d-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
@@ -68,6 +69,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
@@ -77,4 +79,5 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0027-remove-element) |
+| [0088-merge-sorted-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
