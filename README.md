@@ -32,6 +32,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1480-running-sum-of-1d-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
@@ -70,4 +71,8 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0027-remove-element](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0027-remove-element) |
 <!---LeetCode Topics End-->
