@@ -33,6 +33,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [1672-richest-customer-wealth](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
 ## Prefix Sum
 |  |
@@ -42,4 +43,8 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
+## Matrix
+|  |
+| ------- |
+| [1672-richest-customer-wealth](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
