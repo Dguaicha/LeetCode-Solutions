@@ -32,6 +32,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 ## Array
 |  |
 | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1480-running-sum-of-1d-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
@@ -51,6 +52,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 ## Hash Table
 |  |
 | ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 ## Math
 |  |
@@ -60,4 +62,12 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
+## Sorting
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Counting Sort
+|  |
+| ------- |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 <!---LeetCode Topics End-->
