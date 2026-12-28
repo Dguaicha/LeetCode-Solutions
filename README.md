@@ -92,4 +92,8 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0169-majority-element) |
+## String
+|  |
+| ------- |
+| [0058-length-of-last-word](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
 <!---LeetCode Topics End-->
