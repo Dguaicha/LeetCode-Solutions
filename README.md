@@ -98,6 +98,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
+| [1108-defanging-an-ip-address](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1108-defanging-an-ip-address) |
 ## String Matching
 |  |
 | ------- |
