@@ -66,6 +66,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | ------- |
 | [0066-plus-one](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [2413-smallest-even-multiple](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 ## Counting
@@ -135,4 +136,12 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0069-sqrtx) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
