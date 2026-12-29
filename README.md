@@ -66,6 +66,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | ------- |
 | [0066-plus-one](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
+| [2413-smallest-even-multiple](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 ## Counting
 |  |
 | ------- |
@@ -121,4 +122,8 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
