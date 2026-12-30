@@ -148,4 +148,9 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 |  |
 | ------- |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0206-reverse-linked-list](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
