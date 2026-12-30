@@ -70,6 +70,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | [1486-xor-operation-in-an-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [2413-smallest-even-multiple](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
+| [2427-number-of-common-factors](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2427-number-of-common-factors) |
 ## Counting
 |  |
 | ------- |
@@ -129,6 +130,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
+| [2427-number-of-common-factors](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2427-number-of-common-factors) |
 ## Binary Search
 |  |
 | ------- |
@@ -166,4 +168,16 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 |  |
 | ------- |
 | [2236-root-equals-sum-of-children](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2236-root-equals-sum-of-children) |
+## Enumeration
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2427-number-of-common-factors) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2427-number-of-common-factors) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [2427-number-of-common-factors](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2427-number-of-common-factors) |
 <!---LeetCode Topics End-->
