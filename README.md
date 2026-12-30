@@ -43,11 +43,13 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | [1920-build-array-from-permutation](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2574-left-and-right-sum-differences](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2574-left-and-right-sum-differences) |
 ## Prefix Sum
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [2485-find-the-pivot-integer](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2485-find-the-pivot-integer) |
+| [2574-left-and-right-sum-differences](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2574-left-and-right-sum-differences) |
 ## Simulation
 |  |
 | ------- |
