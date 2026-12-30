@@ -41,6 +41,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -71,6 +72,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [2413-smallest-even-multiple](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2427-number-of-common-factors) |
+| [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 ## Counting
 |  |
 | ------- |
