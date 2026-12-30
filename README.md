@@ -46,6 +46,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [2485-find-the-pivot-integer](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2485-find-the-pivot-integer) |
 ## Simulation
 |  |
 | ------- |
@@ -73,6 +74,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | [2413-smallest-even-multiple](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2427-number-of-common-factors) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
+| [2485-find-the-pivot-integer](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2485-find-the-pivot-integer) |
 ## Counting
 |  |
 | ------- |
