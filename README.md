@@ -67,6 +67,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | [0066-plus-one](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+| [1486-xor-operation-in-an-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [2413-smallest-even-multiple](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 ## Counting
@@ -153,4 +154,8 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1486-xor-operation-in-an-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 <!---LeetCode Topics End-->
