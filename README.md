@@ -56,6 +56,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0258-add-digits) |
+| [0412-fizz-buzz](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [1920-build-array-from-permutation](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
 ## Matrix
 |  |
@@ -77,6 +78,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | [0069-sqrtx](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0258-add-digits](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0258-add-digits) |
+| [0412-fizz-buzz](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [1486-xor-operation-in-an-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [2413-smallest-even-multiple](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
@@ -128,6 +130,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | [0344-reverse-string](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [0412-fizz-buzz](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1108-defanging-an-ip-address) |
 | [1678-goal-parser-interpretation](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1678-goal-parser-interpretation) |
