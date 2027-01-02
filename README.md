@@ -55,6 +55,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [1920-build-array-from-permutation](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1920-build-array-from-permutation) |
 ## Matrix
 |  |
@@ -74,6 +75,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | [0066-plus-one](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+| [0258-add-digits](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [1486-xor-operation-in-an-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1486-xor-operation-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1512-number-of-good-pairs) |
 | [2413-smallest-even-multiple](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
@@ -144,6 +146,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2427-number-of-common-factors) |
 ## Binary Search
