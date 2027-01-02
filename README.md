@@ -44,6 +44,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2574-left-and-right-sum-differences) |
+| [2798-number-of-employees-who-met-the-target](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2798-number-of-employees-who-met-the-target) |
 ## Prefix Sum
 |  |
 | ------- |
