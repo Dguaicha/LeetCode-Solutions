@@ -83,6 +83,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2769-find-the-maximum-achievable-number) |
+| [2894-divisible-and-non-divisible-sums-difference](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 ## Counting
 |  |
 | ------- |
