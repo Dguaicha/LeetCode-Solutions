@@ -45,6 +45,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2574-left-and-right-sum-differences](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2574-left-and-right-sum-differences) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2798-number-of-employees-who-met-the-target) |
+| [2942-find-words-containing-character](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2942-find-words-containing-character) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -123,6 +124,7 @@ Solutions use the LeetCode-provided method signatures. Run or submit an individu
 | [0771-jewels-and-stones](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/0771-jewels-and-stones) |
 | [1108-defanging-an-ip-address](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1108-defanging-an-ip-address) |
 | [1678-goal-parser-interpretation](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/1678-goal-parser-interpretation) |
+| [2942-find-words-containing-character](https://github.com/Dguaicha/LeetCode-Solutions/tree/master/2942-find-words-containing-character) |
 ## String Matching
 |  |
 | ------- |
